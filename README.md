@@ -1,5 +1,10 @@
 # ws-eventbus
 
+> [!WARNING]
+> **Archived / Superseded** — This repository has been superseded by [`ws-bus-cpp23`](https://github.com/ws-base-libs/ws-bus-cpp23) (`v0.2.0+`).
+>
+> All features from `ws-eventbus` (`v0.1.1`) — including `OverflowPolicy::Block`, ambient `MessageContext` (`correlation_id` + `source` sender propagation), and typed blocking request/response dispatch — have been amalgamated into [`ws-bus-cpp23`](https://github.com/ws-base-libs/ws-bus-cpp23) alongside per-system `Endpoint` queues, `RingBufferStats`, deterministic `poll_one`/`drain`, and `FatalHandler`. This repository is being archived and retained for historical and pinned-consumer compatibility only.
+
 **Typed pub/sub, command dispatch, and correlation tracking for C++23.** The
 runtime spine of a `ws::` codebase: systems never call each other, they exchange
 data on a bus.
