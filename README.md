@@ -235,4 +235,4 @@ that owns it.
 
 ## Licence
 
-To be added by the owning organisation.
+MIT, see [LICENSE](LICENSE).
